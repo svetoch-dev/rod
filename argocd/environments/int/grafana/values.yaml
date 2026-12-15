@@ -16,3 +16,9 @@ dashboard:
 
 fluentbit-filters:
   enabled: true
+
+grafana-mcp:
+  enabled: true
+
+serviceaccount:
+  enabled: true
