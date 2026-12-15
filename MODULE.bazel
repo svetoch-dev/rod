@@ -13,7 +13,7 @@ bazel_dep(name = "rules_multirun", version = "0.14.0")
 bazel_dep(name = "svetoch_bazel_lib")
 git_override(
     module_name = "svetoch_bazel_lib",
-    commit = "f2bf738870a14bb68754b75aa9f6aa081abc2e9f",  # v0.33.0
+    commit = "11c47ed39f63ab5a94539d644437c9f4a1ea7383",  # v0.34.0
     remote = "https://github.com/svetoch-dev/bazel-lib",
 )
 
